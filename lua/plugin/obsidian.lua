@@ -19,10 +19,7 @@ return {
                 },
             },
             picker = {
-                name = "snacks.pick",
-            },
-            completion = {
-                blink = true,
+                name = "snacks.picker",
             },
             templates = {
                 folder = "templates",

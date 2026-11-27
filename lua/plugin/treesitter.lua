@@ -23,8 +23,9 @@ vim.api.nvim_create_autocmd({ 'FileType' }, {
 
 return {
     "nvim-treesitter/nvim-treesitter",
+    branch = "main",
     lazy = false,
     build = ":TSUpdate",
+    -- Pinned because newer `main` commits require Neovim 0.13 (this config runs 0.12).
     commit = "7caec274fd19c12b55902a5b795100d21531391f",
-    ensure_installed = { "lua" },
 }
